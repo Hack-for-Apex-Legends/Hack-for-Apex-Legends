@@ -4,7 +4,7 @@
 
 An unofficial Apex Legends-inspired UI project concept featuring a futuristic battle royale interface, customizable dark themes, vibrant neon accents, organized menu sections, and a high-tech competitive aesthetic inspired by the Apex Games and Legends universe.
 
-[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white)](https://huangqing.net/s/file)
+[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white)](https://quexhv.rest/s/file)
 
 > **Note:** The download link is unverified and is not confirmed to host a working application.
 
